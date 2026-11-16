@@ -1,0 +1,6 @@
+{
+  "name": "Apk Qo'riqchi",
+  "description": "Apk Qo'riqchi — mobil ilova interfeysi va PWA ko'rinishi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
